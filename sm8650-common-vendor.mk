@@ -725,6 +725,7 @@ PRODUCT_PACKAGES += \
     libqcodec2_dolbyencoderfilter \
     com.google.android.widevine.nonupdatable \
     TimeService \
+    Melody \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     QCC \
